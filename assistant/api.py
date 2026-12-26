@@ -4,10 +4,10 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, ConfigDict, StringConstraints
 
 from .contracts import Query
-
+from .supervisor.agent import Supervisor, discover
 
 app = FastAPI(title="校园课程智能助手", version="0.1.0")
-app.state.supervisor = None
+app.state.supervisor = Supervisor(discover())
 Key = Annotated[str, StringConstraints(pattern=r"^[A-Za-z0-9_-]{1,64}$")]
 
 
