@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+local/
+*.log
+选题说明.txt
+过去项目参考表格.xlsx
+.vscode/
+.idea/
+.pytest_cache/
