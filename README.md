@@ -13,8 +13,8 @@
 | 角色 | 暂定负责人 | 负责范围 | PR 审查人 |
 | --- | --- | --- | --- |
 | A0 组长 | [sweethaohao](https://github.com/sweethaohao) | 主管编排、契约校验与审计 | wzk-12138 |
-| A1 | [CCH3Cl](https://github.com/CCH3Cl) | 问题理解与范围判断 | sweethaohao |
-| A2 | [Hunshow](https://github.com/Hunshow) | 大纲、作业和公开评分规则检索 | CCH3Cl |
+| A1 | [18121152132](https://github.com/18121152132) | 问题理解与范围判断 | sweethaohao |
+| A2 | [Hunshow](https://github.com/Hunshow) | 大纲、作业和公开评分规则检索 | 18121152132 |
 | A3 | [keeen11111](https://github.com/keeen11111) | 课件检索与页码定位 | Hunshow |
 | A4 | [wzk-12138](https://github.com/wzk-12138) | 答案合成与引用校验 | keeen11111 |
 
