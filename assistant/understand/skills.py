@@ -81,6 +81,10 @@ _LEXICON: tuple[tuple[str, tuple[Source, ...], tuple[str, ...]], ...] = (
     ("提交", ("assignment",), ("提交",)),
     ("上传", ("assignment",), ("上传", "提交")),
     ("作业", ("assignment",), ("作业",)),
+    ("二分查找", ("slides",), ("二分查找",)),
+    ("线性查找", ("slides",), ("线性查找",)),
+    ("递归", ("slides",), ("递归",)),
+    ("排序", ("slides",), ("排序",)),
     ("迟交", ("assignment", "grading"), ("迟交", "扣分")),
     ("晚交", ("assignment", "grading"), ("晚交", "扣分")),
     ("逾期", ("assignment", "grading"), ("逾期", "扣分")),
@@ -282,6 +286,9 @@ def validate_decision(candidate: object, question: str, base: Plan) -> Plan:
     keywords = _dedup_keywords(
         (*base.keywords, *_candidate_keywords(parsed.get("keywords"), question, base))
     )
+    # 同时涉及课件与规则时，不能让模型删除任意一路。
+    if "slides" in base.sources and len(base.sources) > 1:
+        sources = base.sources
     return Plan("lookup", keywords or base.keywords, sources)
 
 

@@ -47,16 +47,23 @@ class Supervisor:
                         json.loads(p.read_text(encoding="utf-8"))
                         for p in (root / "data").glob("*/*/manifest.json")}
 
-    def __call__(self, query: Query):
+    def __call__(self, query: Query, *, explain=False):
         rid = uuid4().hex
+        steps = []
+        evidence = ()
 
         def log(agent, decision, **summary):
+            steps.append(dict(agent=agent, decision=decision, hits=summary.get("hits")))
             skills.audit(self.root / "local/audit.jsonl", rid, query.follow_up,
                          agent, decision, **summary)
 
         def finish(text, decision, refs=()):
             log("A0", decision, refs=list(refs))
-            return {"answer": text, "references": list(refs)}
+            result = {"answer": text, "references": list(refs)}
+            if explain:
+                result.update(steps=steps, request_id=rid,
+                              excerpts={e.ref: e.quote for e in evidence if e.ref in refs})
+            return result
 
         def invoke(key, *args):
             goal, permission, criteria = RULES[key]

@@ -25,6 +25,8 @@ def chat(prompt: str, *, transport=None) -> str:
 
     payload = dict(model=model, stream=False,
                    messages=[{"role": "user", "content": prompt}])
+    if provider == "ollama" and model.startswith("qwen3.5"):
+        payload["think"] = False
     try:
         timeout = httpx.Timeout(120 if provider == "ollama" else 30, connect=5)
         with httpx.Client(timeout=timeout, transport=transport, trust_env=False) as client:
