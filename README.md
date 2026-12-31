@@ -2,7 +2,7 @@
 
 学生问「期末占多少，复习哪几页？」时，系统按课程和学期查找考核口径和课件，逐条给出可核对的出处。只使用合成教学资料开发和演示。
 
-[项目立项书](docs/项目立项书.md) · 公共接口、版本过滤和测试已就绪。主管尚未接入，/ask 暂时返回 503。
+[项目立项书](docs/项目立项书.md) · FastAPI、A0、双模型适配器与示例版本清单已接入。四个业务模块和资料待各分支提供。/health 的 agents 列出已加载模块。缺少 A1 时普通提问返回 503，可用「我的成绩是多少」验证入口拦截。
 
 ## 新成员从这里开始
 
@@ -13,8 +13,8 @@
 | 角色 | 暂定负责人 | 负责范围 | PR 审查人 |
 | --- | --- | --- | --- |
 | A0 组长 | [sweethaohao](https://github.com/sweethaohao) | 主管编排、契约校验与审计 | wzk-12138 |
-| A1 | [CCH3Cl](https://github.com/CCH3Cl) | 问题理解与范围判断 | sweethaohao |
-| A2 | [Hunshow](https://github.com/Hunshow) | 大纲、作业和公开评分规则检索 | CCH3Cl |
+| A1 | [18121152132](https://github.com/18121152132) | 问题理解与范围判断 | sweethaohao |
+| A2 | [Hunshow](https://github.com/Hunshow) | 大纲、作业和公开评分规则检索 | 18121152132 |
 | A3 | [keeen11111](https://github.com/keeen11111) | 课件检索与页码定位 | Hunshow |
 | A4 | [wzk-12138](https://github.com/wzk-12138) | 答案合成与引用校验 | keeen11111 |
 

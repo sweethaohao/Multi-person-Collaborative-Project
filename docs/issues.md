@@ -17,7 +17,7 @@
 
 ## A1 问题理解与范围判断
 
-负责人 `CCH3Cl` · PR 审查人 `sweethaohao` · 建议分支 `feat/<编号>-understand`
+负责人 `18121152132` · PR 审查人 `sweethaohao` · 建议分支 `feat/<编号>-understand`
 
 从脱敏问题生成 Plan。先准备口语问法和预期路由，再接入模型。
 
@@ -30,7 +30,7 @@
 
 ## A2 大纲、作业和公开评分规则检索
 
-负责人 `Hunshow` · PR 审查人 `CCH3Cl` · 建议分支 `feat/<编号>-policy`
+负责人 `Hunshow` · PR 审查人 `18121152132` · 建议分支 `feat/<编号>-policy`
 
 接收 Lookup，返回 Evidence 元组。维护 syllabus、assignment、grading 三类合成资料及章节定位。
 
