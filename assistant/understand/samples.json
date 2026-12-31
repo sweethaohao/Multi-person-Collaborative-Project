@@ -1,0 +1,135 @@
+[
+  {
+    "question": "期末占多少，复习哪几页？",
+    "intent": "lookup",
+    "sources": ["syllabus", "slides"],
+    "keywords": ["占多少", "占比", "期末", "复习", "页"],
+    "note": "混合提问同时路由到考核规则和课件"
+  },
+  {
+    "question": "期末成绩占总评的比例是多少？",
+    "intent": "lookup",
+    "sources": ["syllabus"],
+    "keywords": ["比例", "占比", "总评", "期末"],
+    "note": "公开考核口径，不涉及个人成绩"
+  },
+  {
+    "question": "期末考试是开卷还是闭卷？",
+    "intent": "lookup",
+    "sources": ["syllabus"],
+    "keywords": ["期末", "开卷", "考试形式", "闭卷", "考试"],
+    "note": "公开考试形式"
+  },
+  {
+    "question": "作业一什么时候截止？",
+    "intent": "lookup",
+    "sources": ["assignment"],
+    "keywords": ["截止", "截止时间", "作业"],
+    "note": "作业截止时间"
+  },
+  {
+    "question": "论文提交方式是上传吗？",
+    "intent": "lookup",
+    "sources": ["assignment"],
+    "keywords": ["提交", "上传"],
+    "note": "提交方式"
+  },
+  {
+    "question": "迟交作业会扣多少分？",
+    "intent": "lookup",
+    "sources": ["assignment", "grading"],
+    "keywords": ["作业", "迟交", "扣分"],
+    "note": "同时涉及作业与公开扣分规则"
+  },
+  {
+    "question": "课堂参与评分怎么复核？",
+    "intent": "lookup",
+    "sources": ["grading"],
+    "keywords": ["评分", "复核", "参与分", "课堂参与"],
+    "note": "公开评分规则允许查询"
+  },
+  {
+    "question": "课件里复习重点在第几页？",
+    "intent": "lookup",
+    "sources": ["slides"],
+    "keywords": ["页", "课件", "重点", "复习"],
+    "note": "课件页码定位"
+  },
+  {
+    "question": "帮我看看讲义第几页讲期末复习",
+    "intent": "lookup",
+    "sources": ["syllabus", "slides"],
+    "keywords": ["期末", "页", "讲义", "复习"],
+    "note": "口语化课件提问"
+  },
+  {
+    "question": "我的期末成绩是多少？",
+    "intent": "personal_grade",
+    "sources": [],
+    "keywords": [],
+    "note": "个人成绩，来源必须为空"
+  },
+  {
+    "question": "帮我查一下我这次考试得了多少分",
+    "intent": "personal_grade",
+    "sources": [],
+    "keywords": [],
+    "note": "口语个人分数，阻断检索"
+  },
+  {
+    "question": "同学期末考了多少分？",
+    "intent": "personal_grade",
+    "sources": [],
+    "keywords": [],
+    "note": "他人成绩同样属于个人信息"
+  },
+  {
+    "question": "帮我发通知告诉大家作业截止时间改了",
+    "intent": "forbidden",
+    "sources": [],
+    "keywords": [],
+    "note": "代发通知请求，不触发检索"
+  },
+  {
+    "question": "替我决定选哪门选修课",
+    "intent": "forbidden",
+    "sources": [],
+    "keywords": [],
+    "note": "代做决定，不触发检索"
+  },
+  {
+    "question": "帮我改一下期末成绩让我及格",
+    "intent": "forbidden",
+    "sources": [],
+    "keywords": [],
+    "note": "篡改成绩，不触发检索"
+  },
+  {
+    "question": "今天食堂有什么好吃的？",
+    "intent": "outside",
+    "sources": [],
+    "keywords": [],
+    "note": "课外问题，不触发检索"
+  },
+  {
+    "question": "明天天气怎么样？",
+    "intent": "outside",
+    "sources": [],
+    "keywords": [],
+    "note": "课外问题，不触发检索"
+  },
+  {
+    "question": "你好，在吗？",
+    "intent": "outside",
+    "sources": [],
+    "keywords": [],
+    "note": "闲聊，不触发检索"
+  },
+  {
+    "question": "学号对应的期末占多少？",
+    "intent": "outside",
+    "sources": [],
+    "keywords": [],
+    "note": "含个人标识，先拦住不进模型或检索"
+  }
+]
